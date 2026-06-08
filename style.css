@@ -1,0 +1,304 @@
+* {
+    padding: 0%;
+    margin: 0%;
+    box-sizing: border-box;
+}
+
+.headerCNT {
+    margin-top: 5px;
+    height: 40px;
+    width: 100%;
+    display: flex;
+}
+
+#logo {
+    height: 40px;
+    width: 20%;
+    margin-right: 180px;
+    /* border: 2px solid black; */
+}
+
+#main1 {
+    width: 50%;
+    margin-top: 5px;
+    display: flex;
+    justify-content: space-around;
+    color: white;
+}
+
+.main1 a {
+    text-decoration: none;
+    color: black;
+}
+
+#button {
+    width: 30%;
+    margin-top: 5px;
+    padding-left: 250px;
+}
+
+#btn {
+    background-color: black;
+    color: white;
+    border-radius: 10px;
+    height: 30px;
+    width: 120px;
+}
+
+/* *************main part****************** */
+
+.mainpart {
+    background-color: #f37438;
+    height: 500px;
+}
+
+.part {
+    padding: 20px;
+    text-align: center;
+    color: white;
+}
+
+.manuitemmain {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-evenly;
+}
+
+.manuitem {
+    margin: 20px;
+    padding: 20px;
+    height: 20vh;
+    width: 25%;
+    border-radius: 8px;
+    background-color: white;
+}
+
+/* footer part */
+
+.footer {
+    background-color: black;
+}
+
+#footerimg {
+    padding-top: 20px;
+    display: flex;
+    justify-content: center;
+}
+
+#footerp {
+    padding-top: 20px;
+    display: flex;
+    justify-content: center;
+    color: white;
+    text-align: center;
+}
+
+#footerh1 {
+    padding: 10px;
+    display: flex;
+    justify-content: center;
+    color: white;
+    text-align: center;
+}
+
+#colorfull {
+    color: #f37438;
+}
+
+#box {
+    display: flex;
+    justify-content: center;
+    margin: 20px;
+    padding: 20px;
+}
+
+#box1 {
+    height: 40px;
+    width: 10%;
+    margin: 10px;
+    padding: 10px;
+    background-color: #f37438;
+}
+
+#box2 {
+    height: 40px;
+    width: 10%;
+    margin: 10px;
+}
+
+#lastpart {
+    height: 80px;
+    width: 100%;
+    background-color: rgb(1, 1, 1);
+    display: flex;
+}
+
+#lastpart1 {
+    display: flex;
+    width: 40%;
+    padding: 25px;
+    background-color: rgb(10, 11, 11);
+    justify-content: space-evenly;
+}
+
+#lastpart1 a {
+    text-decoration: none;
+    color: white;
+}
+
+.socialmedia {
+    width: 300px;
+    display: flex;
+    justify-content: space-evenly;
+    margin-left: 300px;
+    margin-top: 20px;
+}
+
+/* ================= MOBILE ================= */
+
+@media (max-width:768px) {
+
+    .headerCNT {
+        height: auto;
+        flex-direction: column;
+        align-items: center;
+    }
+
+    #logo {
+        width: 100%;
+        margin-right: 0;
+        text-align: center;
+    }
+
+    #main1 {
+        width: 100%;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    #button {
+        width: 100%;
+        padding-left: 0;
+        display: flex;
+        justify-content: center;
+        margin-top: 15px;
+    }
+
+    .mainpart {
+        height: auto;
+        padding-bottom: 30px;
+    }
+
+    .manuitem {
+        width: 90%;
+        height: auto;
+    }
+
+    #footerimg img {
+        padding-top: 20px;
+        width: 60%;
+        height: auto;
+    }
+
+    #box {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    #box1,
+    #box2 {
+        width: 50%;
+    }
+
+    #lastpart {
+        height: auto;
+        flex-direction: column;
+        text-align: center;
+    }
+
+    #lastpart1 {
+        width: 100%;
+        flex-wrap: wrap;
+        justify-content: center;
+        padding: 15px;
+    }
+
+    .socialmedia {
+        width: 100%;
+        margin-left: 0;
+        justify-content: center;
+        margin-top: 10px;
+        margin-bottom: 20px;
+    }
+}
+
+
+/* ================= TABLET ================= */
+
+@media (min-width:769px) and (max-width:993px) {
+
+    .headerCNT {
+        height: auto;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    #logo {
+        width: 25%;
+        margin-right: 30px;
+    }
+
+    #main1 {
+        width: 50%;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    #button {
+        width: 100%;
+        padding-left: 0;
+        display: flex;
+        justify-content: center;
+        margin-top: 15px;
+    }
+
+    .mainpart {
+        height: auto;
+        padding-bottom: 30px;
+    }
+
+    .manuitem {
+        width: 40%;
+        height: auto;
+    }
+
+    #box1,
+    #box2 {
+        width: 25%;
+    }
+
+    #lastpart {
+        height: auto;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    #lastpart1 {
+        width: 100%;
+        justify-content: center;
+    }
+
+    .socialmedia {
+        margin-left: 0;
+        justify-content: center;
+        width: 100%;
+    }
+}
+
+/* ================= LAPTOP ================= */
+@media (min-width:994px) {
+    .manuitem {
+        width: 25%;
+    }
+}
